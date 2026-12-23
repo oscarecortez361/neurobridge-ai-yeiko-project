@@ -53,6 +53,27 @@ python src/progress_demo.py
 6. Digital twin state updates from session data
 7. Strong privacy, consent, auditing, and role-based access controls
 
+## December 2026 development update
+
+The project has expanded toward a local-first, touch-based communication and phrase-learning interface. The development direction includes:
+
+- Picture and word selection, phrase construction, and spoken feedback.
+- Reading and language-learning activities with accessible, large touch targets.
+- A browser-based interface using Flask, with Raspberry Pi 5 and Ollama as the local computing and AI development stack.
+- Optional large-format Android smartboard deployment.
+
+These features describe the current development direction; the application source and integration tests have not yet been published or verified in this repository.
+
+### NeuroBridge Glass — hardware research
+
+A proposed transparent interactive learning station would combine a clear impact-resistant polycarbonate panel, transparent rear-projection film, an HDMI projector, and a USB infrared touch frame. A conventional 55–86-inch smartboard is an alternative deployment path. The transparent display remains a research concept, not a completed device.
+
+Next steps: validate touch mapping and Linux compatibility, projection brightness and throw distance, browser audio support, secure mounting, and accessibility. Preserve access to existing communication methods and avoid requiring AI for basic communication.
+
+### Privacy and validation
+
+Public examples should use synthetic or generic content only. Do not publish children's personal records, images, recordings, credentials, or private network details. No clinical effectiveness is claimed.
+
 ## Project status
 
 **Early prototype / long-term platform concept.** Development starts with safe synthetic data and transparent logic before adding more advanced AI components.
